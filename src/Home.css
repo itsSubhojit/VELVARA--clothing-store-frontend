@@ -1,0 +1,472 @@
+/* website background color */
+
+body{
+  background-color: #fff2e6; /* soft peach or choose your own */
+}
+
+/* nav and home first img */
+
+.scroll-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.scroll-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.scroll-items h2 {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: bold;
+  text-align: justify;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-right: 150px;
+}
+
+.visit-our-products-btn{
+    border-radius: 8px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:lighter;
+    background-color: black;
+    color: whitesmoke;
+    justify-content:space-around;
+    
+}
+
+.Home-first-image {
+  flex: 1;
+  /* max-width: 550px; */
+  width: 350px;
+  height: auto;
+  border-radius: 30px;
+}
+
+.Home-second-image{
+    flex: 1;
+  /* max-width: 550px; */
+  width: 350px;
+  height: auto;
+  border-radius: 30px;
+}
+
+/* why-we */
+
+.services{
+  margin-top: 60px;
+  text-align: center;
+  font-family:'Times New Roman', Times, serif;
+  font-size: 20px;
+  color: rgb(129, 40, 40);
+}
+.why-we-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 40px 80px;
+}
+
+.why-we {
+  width: 300px;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.why-we:hover {
+  transform: translateY(-5px);
+  background-color: #fce5ce; /* soft peach or choose your own */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+
+.why-we i {
+  font-size: 30px;
+  color: brown;
+  margin-bottom: 10px;
+}
+
+.why-we h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: brown;
+  margin: 10px 0;
+}
+
+.why-we p {
+  font-size: 16px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #333;
+}
+
+/* trending */
+
+.trend{
+  margin-top: 25px;
+  text-align: center;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 25px;
+}
+
+.trending {
+  /* margin-top: 70px; */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.trending-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.trending-card:hover {
+  transform: scale(1.02);
+}
+
+.trending-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+.overlay h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.overlay button {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  padding: 6px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.overlay button:hover {
+  background-color: #fff;
+}
+
+/* dresses */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fceddb;
+}
+
+.dresses-section {
+  margin-top: 40px;
+  padding: 40px 20px;
+  background-color: #fceddb;
+}
+
+.dresses-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.dresses-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  justify-items: center; /* Centers cards horizontally in each grid cell */
+}
+
+.dresses-card {
+  position: relative;
+  width: 300px;
+  height: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12), 0 1.5px 5px rgba(0,0,0,0.08);
+  transition: box-shadow 0.3s, transform 0.3s;
+  display: flex;
+  align-items: flex-end;
+  /* Ensures the button is always at the bottom with flex, but image is absolute, so not strictly necessary. */
+}
+
+.dresses-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.15);
+  transform: translateY(-8px) scale(1.03);
+}
+
+.dresses-card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  z-index: 1;
+}
+
+.dresses-card button {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  padding: 10px 20px;
+  background-color: #fff;
+  color: #232323;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+  font-size: 1.05rem;
+  z-index: 2;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dresses-card button:hover {
+  background: #232323;
+  color: #fff;
+}
+
+/* Responsive: If screen smaller, use fewer columns */
+@media (max-width: 1400px) {
+  .dresses-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 1000px) {
+  .dresses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .dresses-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.contact-us {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+/* Map styling */
+.map iframe {
+  margin-top: 15px;
+  border: 0;
+  border-radius: 20px;  /* Rounded corners */
+  width: 600px;
+  height: 450px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+/* Contact form styling */
+.contact {
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 28px;
+  min-width: 500px;
+  max-width: 500px;
+  height:450px;
+  margin-left: 20px;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+  color: #233c61;
+}
+
+/* Form fields */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+form input[type="text"], 
+form input[type="number"] {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccd7e6;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+
+
+/*about*/
+
+/* About Us Section */
+.about {
+    width: 100%;
+    height: auto; /* Adjust height to auto to fit content */
+    padding: 70px 0;
+    display: flex; /* Use flexbox for better alignment */
+    flex-direction: row; /* Align image and text side by side */
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Add space between image and text */
+}
+
+.about_image {
+    flex: 1; /* Allow the image to take up one part of the available space */
+    text-align: center; /* Center the image */
+}
+
+.about_image img {
+    width: 70%; /* Ensure the image takes the full width of the container */
+    max-width: 400px; /* Limit the maximum width of the image */
+    height: auto; /* Maintain the aspect ratio */
+}
+
+.about_tag {
+    flex: 2; /* Allow the text container to take up two parts of the available space */
+    text-align: left; /* Align the text to the left */
+    padding: 0 20px; /* Add padding for better spacing */
+}
+
+.about_tag h1 {
+    font-size: 45px; /* Ensure the font size is consistent */
+    margin-bottom: 20px;
+}
+
+.about_tag p {
+    font-size: 18px; /* Adjust font size for readability */
+    line-height: 1.6; /* Increase line height for better readability */
+}
+
+
+/* Footer */
+footer {
+    width: 100%;
+    /* background: transparent; Transparent background */
+    background-color: rgb(247, 227, 199);
+    border-radius: 20px;
+}
+
+footer .footer_main {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+footer .footer_main .tag {
+    margin: 10px 0;
+}
+
+footer .footer_main .tag img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+footer .footer_main .tag p {
+    width: 250px;
+    line-height: 22px;
+    text-align: justify;
+}
+
+footer .footer_main .tag h1 {
+    font-size: 25px;
+    margin: 25px 0;
+    color: #000;
+}
+
+footer .footer_main .tag a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+footer .footer_main .tag i {
+    margin-right: 10px; /* spacing between icon and text */
+}
+
+footer .footer_main .tag .social_link i {
+    margin: 0 5px;
+}
+
+footer .footer_main .tag .search_bar {
+    width: 230px;
+    height: 30px;
+    background: transparent; /* Transparent search bar */
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 5px;
+}
+
+footer .footer_main .tag .search_bar input {
+    width: 200px;
+    padding: 2px 0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    background: whitesmoke;
+}
+
+footer .footer_main .tag .search_bar button {
+    padding: 7px 15px;
+    background: red;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+
+footer .end {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    color: #000;
+}
+
+footer .end span {
+    color: red;
+    margin-left: 10px;
+}
+
+

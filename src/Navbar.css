@@ -1,0 +1,69 @@
+nav {
+  display: flex;
+  justify-content: space-between; /* space between brand and links */
+  align-items: center;
+  padding: 10px 40px;
+  /* background-color: hsla(290, 36%, 34%, 0.868); */
+  position: relative;
+  border-radius: 10px;
+  margin-top: 25px;
+  
+ 
+}
+
+.brand {
+  background-color: rgba(229, 144, 144, 0.836);
+  color: rgb(0, 0, 0);
+  padding: 8px 16px;
+  /* border-radius:20px; */
+  border: none;
+  font-weight: bold;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.arrow {
+  margin-left: 5px;
+}
+
+/* CENTER the links absolutely */
+.nav-links {
+  /* position: absolute;
+  left: 50%;
+  transform: translateX(-50%); */
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav-links a {
+  padding: 10px;      /* for space around links */
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+
+.nav-links a:hover{
+  background-color: rgba(230, 83, 83, 0.86);
+  border-radius: 10px;
+}
+
+/* Right Account Button */
+.account-btn {
+  background-color: gold;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.account-btn:hover {
+  background-color: orange;
+}
+
